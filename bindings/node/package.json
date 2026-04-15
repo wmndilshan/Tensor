@@ -1,0 +1,23 @@
+{
+  "name": "tinytensor",
+  "version": "0.1.0",
+  "description": "TinyTensor Node.js bindings",
+  "main": "index.js",
+  "gypfile": true,
+  "scripts": {
+    "build": "node-gyp configure build",
+    "build:cpu": "node-gyp configure build",
+    "build:cuda": "node-gyp rebuild --use_cuda=1",
+    "rebuild": "node-gyp rebuild",
+    "example:add": "node ../../examples/node/example_add.js",
+    "example:matmul": "node ../../examples/node/example_matmul.js",
+    "example:gpu": "node ../../examples/node/example_cpu_gpu.js",
+    "bench": "node bench.js"
+  },
+  "dependencies": {
+    "node-addon-api": "^8.1.0"
+  },
+  "devDependencies": {
+    "node-gyp": "^11.0.0"
+  }
+}
